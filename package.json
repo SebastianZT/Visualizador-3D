@@ -1,0 +1,26 @@
+{
+  "name": "blender-3d-viewer",
+  "version": "2.0.0",
+  "description": "Visualizador interactivo de proyectos 3D de Blender — Client-side",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.3"
+  },
+  "keywords": [
+    "blender",
+    "3d",
+    "viewer",
+    "threejs",
+    "gltf",
+    "webgl"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}
